@@ -4,7 +4,7 @@ Mechatronics Engineering student at the **University of Waterloo** (3.92 GPA). I
 
 ## About Me
 
-- Currently working as an **Automation Engineer** at Precision Resource, designing autonomous inspection systems with FANUC robots
+- Currently working as an **Automation Engineer** at Precision Resource, designing autonomous inspection systems
 - **Mechanical Project Manager** at Waterloo Aerial Robotics Group (WARG) — drones, CFD, avionics
 - Former Lead Designer at WARP7 Robotics (FRC) — 3 years of competition robotics
 - Based in Waterloo, Ontario
@@ -21,7 +21,7 @@ C/C++ · Arduino · nRF54L15 · STM32 · ESP32 · Pro Micro
 SolidWorks · Fusion360 · OnShape · ANSYS · 3D Printing · CNC Machining · Thermoforming
 
 **Software**
-Python · React Native (Expo) · Git · JLCPCB · RobotGuide (FANUC)
+C++ · React Native (Expo) · Git · JLCPCB · RobotGuide (FANUC)
 
 ## Projects
 
