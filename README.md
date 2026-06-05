@@ -1,6 +1,6 @@
 # Hi, I'm Jackson Barber
 
-Mechatronics Engineering student at the **University of Waterloo** (3.92 GPA). I build things at the intersection of embedded systems, PCB design, and mechanical engineering — from custom smartwatches to robotics systems.
+Mechatronics Engineering student at the **University of Waterloo**. I build things at the intersection of embedded systems, PCB design, and mechanical engineering — from custom smartwatches to robotics systems.
 
 ## About Me
 
@@ -38,4 +38,3 @@ C++ · React Native (Expo) · Git · JLCPCB · RobotGuide (FANUC)
 
 - **Email:** j7barber@uwaterloo.ca
 - **LinkedIn:** [linkedin.com/in/jacksterb1234](https://linkedin.com/in/jacksterb1234)
-- **Portfolio:** [j7barber.uwaterloo.ca](https://j7barber.uwaterloo.ca)
